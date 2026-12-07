@@ -1,5 +1,7 @@
 # ascii-portfolio
 
+[![CI](https://github.com/ianalloway/ascii-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ianalloway/ascii-portfolio/actions/workflows/ci.yml)
+
 Landing page for [ianalloway.xyz](https://ianalloway.xyz): a rotating 3D "IA" monogram rendered live as shape-aware ASCII, with work, lab, about and contact sections in terminal style.
 
 Vite, Three.js, GSAP, plain CSS.
